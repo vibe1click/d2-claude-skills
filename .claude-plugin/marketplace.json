@@ -1,0 +1,41 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "d2",
+  "owner": { "name": "vibe1click" },
+  "metadata": {
+    "description": "Перевірені скіли для команди D2: вайбкодинг, тексти, маркетинг. Неофіційні, зібрані з відкритих джерел із зафіксованою версією.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "d2-vibecoding",
+      "source": "./plugins/d2-vibecoding",
+      "description": "Claude спершу розпитує вас про задачу раундами питань і лише потім береться до роботи. Менше переробок.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": { "name": "Matt Pocock (скіли), vibe1click (збірка)" },
+      "homepage": "https://github.com/mattpocock/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "d2-texts",
+      "source": "./plugins/d2-texts",
+      "description": "Прибирає з тексту ознаки ШІ-стилю: штампи, зайві тире, рекламну мову. Найкраще працює з англійськими текстами.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": { "name": "Siqi Chen / blader (скіл), vibe1click (збірка)" },
+      "homepage": "https://github.com/blader/humanizer",
+      "license": "MIT"
+    },
+    {
+      "name": "d2-marketing",
+      "source": "./plugins/d2-marketing",
+      "description": "Чотири маркетингові скіли: копірайтинг, редагування текстів, email-розсилки, SEO-аудит.",
+      "version": "1.0.0",
+      "category": "marketing",
+      "author": { "name": "Corey Haines (скіли), vibe1click (збірка)" },
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT"
+    }
+  ]
+}

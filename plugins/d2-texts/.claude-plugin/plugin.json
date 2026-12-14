@@ -1,0 +1,8 @@
+{
+  "name": "d2-texts",
+  "description": "Прибирає з тексту ознаки ШІ-стилю. Найкраще працює з англійськими текстами.",
+  "version": "1.0.0",
+  "author": { "name": "Siqi Chen / blader (скіл), vibe1click (збірка)" },
+  "homepage": "https://github.com/blader/humanizer",
+  "license": "MIT"
+}

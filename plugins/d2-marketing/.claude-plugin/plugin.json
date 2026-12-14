@@ -1,0 +1,8 @@
+{
+  "name": "d2-marketing",
+  "description": "Копірайтинг, редагування текстів, email-розсилки, SEO-аудит.",
+  "version": "1.0.0",
+  "author": { "name": "Corey Haines (скіли), vibe1click (збірка)" },
+  "homepage": "https://github.com/coreyhaines31/marketingskills",
+  "license": "MIT"
+}

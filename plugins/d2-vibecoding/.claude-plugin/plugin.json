@@ -1,0 +1,8 @@
+{
+  "name": "d2-vibecoding",
+  "description": "Claude спершу розпитує вас про задачу раундами питань і лише потім береться до роботи.",
+  "version": "1.0.0",
+  "author": { "name": "Matt Pocock (скіли), vibe1click (збірка)" },
+  "homepage": "https://github.com/mattpocock/skills",
+  "license": "MIT"
+}
